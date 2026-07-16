@@ -1248,7 +1248,9 @@ button {
 
   .resume-page {
     max-width: none;
-    padding: 0;
+    /* Baked-in margin: browsers (Chrome's "Save as PDF" in particular)
+       often ignore @page margin when the user's margin setting is "None". */
+    padding: 16mm 14mm;
     margin: 0;
   }
 

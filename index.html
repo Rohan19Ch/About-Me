@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohan Choudhary — Lead SDET | Quality Engineering</title>
+  <meta name="description" content="Rohan Choudhary, Lead Software Development Engineer in Test at InfoEdge. Building automation frameworks, CI/CD pipelines and agentic quality engineering systems across Android, Web and backend.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rohan Choudhary — Lead SDET | Quality Engineering">
+  <meta property="og:description" content="Engineering scalable quality systems through automation, AI and agentic testing.">
+  <!-- TODO: add assets/og-image.png (1200x630) and og:url once deployed -->
+  <meta property="og:image" content="assets/og-image.png">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- Icon sprite: line icons only, referenced via <use> -->
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 6.8 6.8 0 0 0 20 14.5Z"></path>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16"></path>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18"></path>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M7 17L17 7M9 7h8v8"></path>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+      <path d="M3 7l9 6 9-6"></path>
+    </symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24">
+      <path d="M7 3h7l4 4v14H7z"></path>
+      <path d="M14 3v4h4M10 12h6M10 16h6"></path>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="nav-brand"><span class="dot" aria-hidden="true"></span>Rohan Choudhary</a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" type="button">
+          <svg class="icon-inline theme-icon-light" width="16" height="16"><use href="#icon-sun"></use></svg>
+          <svg class="icon-inline theme-icon-dark" width="16" height="16"><use href="#icon-moon"></use></svg>
+        </button>
+        <a class="btn btn-primary nav-actions-resume" href="resume.html">Resume</a>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks" type="button">
+          <svg class="icon-inline" width="18" height="18"><use href="#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="top"></div>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span>Currently building quality systems at InfoEdge India Ltd.</p>
+        <h1 class="hero-title">Rohan Choudhary</h1>
+        <p class="hero-role">Lead Software Development Engineer in Test</p>
+        <p class="hero-summary">Engineering scalable quality systems through automation, AI and agentic testing.</p>
+
+        <div class="hero-actions btn-group">
+          <a class="btn btn-primary" href="resume.html">
+            <svg class="icon-inline" width="15" height="15"><use href="#icon-file"></use></svg>
+            <span>Resume</span>
+          </a>
+          <!-- TODO: replace with your GitHub profile URL -->
+          <a class="btn" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-inline" width="15" height="15"><use href="#icon-external"></use></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/rohan-choudhary-a7057520a/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-inline" width="15" height="15"><use href="#icon-external"></use></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="btn" href="mailto:rohanhooda2001@gmail.com">
+            <svg class="icon-inline" width="15" height="15"><use href="#icon-mail"></use></svg>
+            <span>Email</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>Noida, India</span>
+          <span>InfoEdge India Ltd.</span>
+          <span>Since Jan 2022</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">01 · About</span>
+            <h2 class="section-title" id="about-title">Professional summary</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <p class="section-lede">Lead Software Development Engineer in Test with experience building automation frameworks, CI/CD pipelines and quality engineering platforms across Android, Web and backend systems.</p>
+          <p class="callout"><strong>Current focus —</strong> evolving quality engineering from traditional automation toward intelligent, agentic systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Journey -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">02 · Career Journey</span>
+            <h2 class="section-title" id="journey-title">Four roles, one company</h2>
+          </div>
+          <span class="section-note">InfoEdge India Ltd. — Noida</span>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-row">
+              <span class="timeline-role">Intern</span>
+              <time class="timeline-date" datetime="2022-01">Jan 2022 – May 2022</time>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-row">
+              <span class="timeline-role">SDET</span>
+              <time class="timeline-date" datetime="2022-06">Jun 2022 – May 2025</time>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-row">
+              <span class="timeline-role">Senior SDET</span>
+              <time class="timeline-date" datetime="2025-06">Jun 2025 – May 2026</time>
+            </div>
+          </li>
+          <li class="timeline-item is-current">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-row">
+              <span class="timeline-role">Lead SDET</span>
+              <time class="timeline-date" datetime="2026-06">Jun 2026 – Present</time>
+            </div>
+            <span class="timeline-badge">SDET → Lead SDET in 4 years</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">03 · Experience</span>
+            <h2 class="section-title" id="experience-title">Professional experience</h2>
+          </div>
+        </div>
+
+        <article class="experience-entry">
+          <div class="experience-head">
+            <div>
+              <span class="experience-title">Lead SDET</span>
+              <span class="experience-org">InfoEdge India Ltd.</span>
+            </div>
+            <time class="experience-date" datetime="2026-06">Jun 2026 – Present</time>
+          </div>
+          <ul class="experience-list">
+            <li>Leading adoption of agentic testing for new feature validation.</li>
+            <li>Designing self-healing automation loops using AI agents.</li>
+            <li>Driving automation architecture and engineering strategy.</li>
+            <li>Building intelligent monitoring and validation systems.</li>
+            <li>Working directly with stakeholders for rapid issue resolution and delivery.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-head">
+            <div>
+              <span class="experience-title">Senior SDET</span>
+              <span class="experience-org">InfoEdge India Ltd.</span>
+            </div>
+            <time class="experience-date" datetime="2025-06">Jun 2025 – May 2026</time>
+          </div>
+          <ul class="experience-list">
+            <li>Designed reusable automation frameworks across Android, Web and APIs.</li>
+            <li>Led migration of automation execution into Jenkins-based CI/CD pipelines.</li>
+            <li>Leveraged AI to accelerate framework development, pipeline creation and engineering workflows.</li>
+            <li>Automated operational processes including release workflows and Jira on-call tracking.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-head">
+            <div>
+              <span class="experience-title">SDET</span>
+              <span class="experience-org">InfoEdge India Ltd.</span>
+            </div>
+            <time class="experience-date" datetime="2022-06">Jun 2022 – May 2025</time>
+          </div>
+          <ul class="experience-list">
+            <li>Joined the product during its early growth stage, where automation efforts began in 2023.</li>
+            <li>Initially focused on manual testing and product quality.</li>
+            <li>Contributed to building the team's automation framework from 2023 onward.</li>
+            <li>Owned end-to-end quality for assigned features, consistently delivering approximately 95% defect-free work in later years.</li>
+            <li>Conducted regular knowledge transfer sessions.</li>
+            <li>Collaborated directly with developers, product managers and stakeholders for quick issue resolution.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-head">
+            <div>
+              <span class="experience-title">Intern</span>
+              <span class="experience-org">InfoEdge India Ltd.</span>
+            </div>
+            <time class="experience-date" datetime="2022-01">Jan 2022 – May 2022</time>
+          </div>
+          <ul class="experience-list">
+            <li>Contributed to manual testing across Android, Web and API applications.</li>
+            <li>Participated in regression testing, defect reporting and feature validation.</li>
+            <li>Gained hands-on experience with SDLC practices and manual QA processes.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Career Evolution -->
+    <section class="section" id="evolution" aria-labelledby="evolution-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">04 · Trajectory</span>
+            <h2 class="section-title" id="evolution-title">Career evolution</h2>
+          </div>
+        </div>
+
+        <div class="evolution-flow">
+          <div class="evolution-step">
+            <span class="evolution-step-label">Manual Testing</span>
+            <span class="evolution-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="evolution-step">
+            <span class="evolution-step-label">Automation</span>
+            <span class="evolution-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="evolution-step">
+            <span class="evolution-step-label">Framework Engineering</span>
+            <span class="evolution-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="evolution-step">
+            <span class="evolution-step-label">Platform Engineering</span>
+            <span class="evolution-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="evolution-step">
+            <span class="evolution-step-label">AI Assisted Development</span>
+            <span class="evolution-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="evolution-step">
+            <span class="evolution-step-label">Agentic Quality Engineering</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">05 · Projects</span>
+            <h2 class="section-title" id="projects-title">Representative work</h2>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category" id="filterBar">
+          <button class="filter-chip is-active" data-filter="all" type="button">All</button>
+          <button class="filter-chip" data-filter="data" type="button">Data &amp; Validation</button>
+          <button class="filter-chip" data-filter="cicd" type="button">CI/CD &amp; Infra</button>
+          <button class="filter-chip" data-filter="ai" type="button">AI &amp; Agentic</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card" data-category="data">
+            <div class="project-head">
+              <h3 class="project-title">Event Validation Framework</h3>
+              <span class="project-status">Production</span>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Problem</span>
+              <p class="project-field-value">Business events emitted by product features needed to be verified for correctness at the data layer, not just at the API surface.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Solution</span>
+              <p class="project-field-value">Built an automation-driven validation framework that checks emitted events directly against ClickHouse and MySQL records.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Outcome</span>
+              <p class="project-field-value">In active use for ongoing event validation across product features.</p>
+            </div>
+            <div class="project-tags">
+              <span class="tag">ClickHouse</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Event Validation</span>
+              <span class="tag">Automation</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="cicd">
+            <div class="project-head">
+              <h3 class="project-title">Android CI/CD Platform</h3>
+              <span class="project-status">Production</span>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Problem</span>
+              <p class="project-field-value">Android build, deployment and regression execution were manual and slowed release cycles.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Solution</span>
+              <p class="project-field-value">Migrated automation execution into Jenkins-based CI/CD pipelines integrated with Appium for Android regression.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Outcome</span>
+              <p class="project-field-value">Standard release path for Android build, deploy and regression automation.</p>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Jenkins</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Android</span>
+              <span class="tag">Appium</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="cicd">
+            <div class="project-head">
+              <h3 class="project-title">Automation Infrastructure</h3>
+              <span class="project-status">Production</span>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Problem</span>
+              <p class="project-field-value">Automation suites needed consistent, disposable environments across local machines and CI runners.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Solution</span>
+              <p class="project-field-value">Containerized automation infrastructure using Docker and Android Emulator, running Selenium and Appium suites.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Outcome</span>
+              <p class="project-field-value">Reproducible test environments for Web and Android automation.</p>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Docker</span>
+              <span class="tag">Android Emulator</span>
+              <span class="tag">Selenium</span>
+              <span class="tag">Appium</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-head">
+              <h3 class="project-title">AI-assisted Engineering</h3>
+              <span class="project-status is-active">Active</span>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Problem</span>
+              <p class="project-field-value">Framework development, code review and pipeline creation carried significant manual engineering overhead.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Solution</span>
+              <p class="project-field-value">Adopted AI-assisted code review, framework generation and engineering workflows across the team.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Outcome</span>
+              <p class="project-field-value">Faster framework and pipeline development cycles.</p>
+            </div>
+            <div class="project-tags">
+              <span class="tag">AI Code Review</span>
+              <span class="tag">AI Framework Generation</span>
+              <span class="tag">AI Engineering Workflows</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-head">
+              <h3 class="project-title">Agentic Quality Engineering</h3>
+              <span class="project-status is-active">In Progress</span>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Problem</span>
+              <p class="project-field-value">Traditional automation doesn't self-diagnose or adapt when the application under test changes.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Solution</span>
+              <p class="project-field-value">Designing agentic testing and automation healing loops that validate features and recover from breakage with less manual intervention.</p>
+            </div>
+            <div class="project-field">
+              <span class="project-field-label">Outcome</span>
+              <p class="project-field-value">Current focus area — ongoing, part of the future roadmap.</p>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Agentic Testing</span>
+              <span class="tag">Automation Healing Loops</span>
+              <span class="tag">Intelligent Validation</span>
+              <span class="tag">Future Roadmap</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">06 · Stack</span>
+            <h2 class="section-title" id="stack-title">Technology &amp; tools</h2>
+          </div>
+        </div>
+        <div class="badge-grid">
+          <span class="skill-badge">Java</span>
+          <span class="skill-badge">SQL</span>
+          <span class="skill-badge">Appium</span>
+          <span class="skill-badge">Selenium</span>
+          <span class="skill-badge">REST Assured</span>
+          <span class="skill-badge">Android</span>
+          <span class="skill-badge">Jenkins</span>
+          <span class="skill-badge">Docker</span>
+          <span class="skill-badge">Linux</span>
+          <span class="skill-badge">Git</span>
+          <span class="skill-badge">ClickHouse</span>
+          <span class="skill-badge">MySQL</span>
+          <span class="skill-badge">Automation Framework Design</span>
+          <span class="skill-badge">CI/CD</span>
+          <span class="skill-badge">AI-assisted Engineering</span>
+          <span class="skill-badge">Agentic Testing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">07 · Education</span>
+            <h2 class="section-title" id="education-title">Education</h2>
+          </div>
+        </div>
+        <div class="education-row">
+          <div>
+            <p class="education-degree">B.Tech</p>
+            <p class="education-school">Dr. A.P.J. Abdul Kalam Technical University</p>
+          </div>
+          <div class="education-meta">2018 – 2022<br>CGPA 8.83 / 10</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recruiter / Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="recruiter-panel">
+          <div>
+            <h2 id="contact-title">For recruiters</h2>
+            <p>Full role history, detailed bullet points and print-ready formatting.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="resume.html">View Resume</a>
+            <a class="btn" href="mailto:rohanhooda2001@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Rohan Choudhary</span>
+      <div class="footer-links">
+        <a href="mailto:rohanhooda2001@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-choudhary-a7057520a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <!-- TODO: replace with your GitHub profile URL -->
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
